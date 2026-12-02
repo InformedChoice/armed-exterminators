@@ -1,10 +1,11 @@
 baseURL = "https://armedexterminators.net/"
-languageCode = "en-us"
+locale = "en-us"
 title = "Armed Exterminators"
 theme = "armed-neon"
 ignoreLogs = ['warning-goldmark-raw-html']
 
 [params]
+  siteLocale = "en-us"
   description = "Professional pest control services serving Pasadena and surrounding areas. Family-owned business based in Duarte, CA. Rodent control, wildlife removal, and comprehensive pest management."
   author = "Armed Exterminators"
   email = "armedex@sbcglobal.net"
@@ -50,3 +51,9 @@ ignoreLogs = ['warning-goldmark-raw-html']
   changefreq = "weekly"
   filename = "sitemap.xml"
   priority = 0.5
+
+# Preserve the site's existing Markdown link and image rendering.
+[markup.goldmark.renderHooks.link]
+  useEmbedded = "never"
+[markup.goldmark.renderHooks.image]
+  useEmbedded = "never"

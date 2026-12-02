@@ -11,7 +11,7 @@
       {{ .Content }}
 
       <section class="areas">
-        {{ $areaData := .Site.Data.service_areas.areas }}
+        {{ $areaData := readFile "data/service_areas/areas.yaml" | transform.Unmarshal }}
         
         <!-- San Gabriel Valley -->
         <div id="san-gabriel-valley" class="area-section">

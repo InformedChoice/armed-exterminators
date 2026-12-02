@@ -218,7 +218,7 @@
             <span class="title-main">Our Service Areas</span>
         </h2>
         
-        {{ $areaData := .Site.Data.service_areas.areas }}
+        {{ $areaData := readFile "data/service_areas/areas.yaml" | transform.Unmarshal }}
         
         <!-- Area Tabs/Buttons -->
         <div class="area-selector-home">
