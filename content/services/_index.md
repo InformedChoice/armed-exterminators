@@ -2,6 +2,7 @@
 title: "Pest Control Services | San Gabriel Valley, Los Angeles & San Fernando Valley"
 description: "Since 1997, Armed Exterminators has delivered fast, effective pest control across the San Gabriel Valley, Los Angeles & the San Fernando Valley. Call for a quote."
 draft: false
+layout: services-list
 ---
 
 # Professional Pest Control for the San Gabriel Valley & Greater Los Angeles
